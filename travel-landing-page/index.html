@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Explorer</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+        <div class="container">
+
+            <div class="logo">
+                <h2>Travel Explorer</h2>
+            </div>
+
+            <nav id="navbar">
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#destinations">Destinations</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Hamburger Menu -->
+            <div class="menu-toggle" id="menu-toggle">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- ================= MAIN ================= -->
+
+    <main>
+
+        <!-- ================= HERO SECTION ================= -->
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <p class="tagline">
+                    Explore the World with Us
+                </p>
+
+                <h1>
+                    Discover Beautiful Places Around the Globe
+                </h1>
+
+                <p>
+                    Plan your dream vacation with exciting destinations,
+                    affordable packages, and unforgettable experiences.
+                </p>
+
+                <a href="#destinations" class="btn">
+                    Explore Now
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- ================= FEATURES SECTION ================= -->
+
+        <section class="features" id="features">
+
+            <div class="container">
+
+                <h2>Why Choose Travel Explorer?</h2>
+
+                <p class="section-text">
+                    We help travelers discover amazing destinations with
+                    affordable packages and excellent customer support.
+                </p>
+
+                <div class="feature-container">
+
+                    <div class="feature-box">
+                        <i class="fa-solid fa-plane"></i>
+                        <h3>Easy Booking</h3>
+                        <p>
+                            Book flights and travel packages quickly with
+                            a simple and secure process.
+                        </p>
+                    </div>
+
+                    <div class="feature-box">
+                        <i class="fa-solid fa-map-location-dot"></i>
+                        <h3>Best Destinations</h3>
+                        <p>
+                            Explore famous tourist attractions across the
+                            world with our curated guides.
+                        </p>
+                    </div>
+
+                    <div class="feature-box">
+                        <i class="fa-solid fa-headset"></i>
+                        <h3>24/7 Support</h3>
+                        <p>
+                            Our travel experts are available anytime to
+                            assist you during your journey.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ================= DESTINATIONS ================= -->
+
+        <section class="destinations" id="destinations">
+
+            <div class="container">
+
+                <h2>Popular Destinations</h2>
+
+                <div class="destination-container">
+
+                    <!-- Card 1 -->
+
+                    <div class="card">
+
+                        <img src="images/destination1.jpg" alt="Maldives">
+
+                        <div class="card-content">
+
+                            <h3>Maldives</h3>
+
+                            <p>
+                                Crystal-clear water, luxurious resorts,
+                                and relaxing beaches for your dream vacation.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Card 2 -->
+
+                    <div class="card">
+
+                        <img src="images/destination2.jpg" alt="Switzerland">
+
+                        <div class="card-content">
+
+                            <h3>Switzerland</h3>
+
+                            <p>
+                                Enjoy breathtaking mountains, lakes,
+                                snowy landscapes, and scenic train rides.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Card 3 -->
+
+                    <div class="card">
+
+                        <img src="images/destination3.jpg" alt="Bali">
+
+                        <div class="card-content">
+
+                            <h3>Bali</h3>
+
+                            <p>
+                                Experience tropical beaches, temples,
+                                waterfalls, and rich cultural traditions.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ================= CONTACT ================= -->
+
+        <section class="contact" id="contact">
+
+            <div class="container">
+
+                <h2>Contact Us</h2>
+
+                <p>
+                    Have questions or want travel updates?
+                    Send us a message.
+                </p>
+
+                <form>
+
+                    <input
+                        type="text"
+                        placeholder="Enter Your Name"
+                        required>
+
+                    <input
+                        type="email"
+                        placeholder="Enter Your Email"
+                        required>
+
+                    <textarea
+                        rows="6"
+                        placeholder="Your Message"
+                        required>
+                    </textarea>
+
+                    <button type="submit" class="btn">
+                        Send Message
+                    </button>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <div class="container">
+
+            <p>
+                © 2026 Travel Explorer. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script>
+        const menuToggle = document.getElementById("menu-toggle");
+        const navbar = document.getElementById("navbar");
+
+        menuToggle.addEventListener("click", () => {
+            navbar.classList.toggle("active");
+        });
+    </script>
+
+</body>
+</html>
